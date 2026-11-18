@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import { useState } from 'react';
 import { Leaf, Heart, Sparkles, Calendar, Briefcase, Coffee } from 'lucide-react';
 import '../index.css';
 
@@ -43,12 +43,10 @@ function Services() {
 
     const currentServices = activeTab === 'private' ? privateServices : businessServices;
 
-    const toggleTab = () => {
-        setActiveTab(prev => prev === 'private' ? 'business' : 'private');
-    };
+
 
     return (
-        <section id="services" className="section services">
+        <section id="teenused" className="section services">
             <div className="container">
                 <div style={{ textAlign: 'center', marginBottom: '1rem' }}>
                     <h2 className="section-title">Mida me pakume</h2>
@@ -59,10 +57,10 @@ function Services() {
                     <button className={`btn ${activeTab === 'private' ? '' : 'btn-outline'}`} onClick={() => setActiveTab('private')}>Eraklient</button>
                     <button className={`btn ${activeTab === 'business' ? '' : 'btn-outline'}`} onClick={() => setActiveTab('business')}>Äriklient</button>
                 </div>
-                
+
                 <div className="carousel-container" style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', position: 'relative' }}>
                     <div className="carousel-content" style={{ flex: 1, textAlign: 'center', animation: 'fadeIn 0.5s ease', minHeight: '350px' }} key={activeTab}>
-                        <div className="services-grid" style={{ gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))', maxWidth: '1000px', margin: '0 auto', gap: '2rem', marginTop: 0 }}>
+                        <div className="services-grid" style={{ maxWidth: '1000px', margin: '0 auto', marginTop: 0 }}>
                             {currentServices.map((service, idx) => (
                                 <div key={idx} className="service-card">
                                     <div className="service-icon">
@@ -76,7 +74,7 @@ function Services() {
                     </div>
 
                 </div>
-                
+
                 <div className="carousel-indicators" style={{ display: 'flex', justifyContent: 'center', gap: '1rem', marginTop: '2rem' }}>
                     <div style={{ width: '12px', height: '12px', borderRadius: '50%', backgroundColor: activeTab === 'private' ? '#C8D6C1' : '#ccc', cursor: 'pointer', transition: 'background-color 0.3s ease' }} onClick={() => setActiveTab('private')}></div>
                     <div style={{ width: '12px', height: '12px', borderRadius: '50%', backgroundColor: activeTab === 'business' ? '#C8D6C1' : '#ccc', cursor: 'pointer', transition: 'background-color 0.3s ease' }} onClick={() => setActiveTab('business')}></div>
@@ -84,7 +82,6 @@ function Services() {
             </div>
         </section>
     );
-};
+}
 
 export default Services;
-

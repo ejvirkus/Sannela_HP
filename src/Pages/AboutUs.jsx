@@ -1,62 +1,75 @@
-import React from 'react';
-import { Leaf, Heart, Sparkles } from 'lucide-react';
 import '../index.css';
+import Lisann from '../assets/AAP05694.jpg';
+import Annela from '../assets/AAP057041.jpg';
+import Sannela from '../assets/AAP05719.jpg';
 
 function AboutUs() {
     return (
-        <div className="AboutUs">
-            <main>
-                <section className="section page-header" style={{ textAlign: 'center', backgroundColor: '#F8F9F5', paddingTop: '160px', paddingBottom: '4rem' }}>
-                    <div className="container">
-                        <h1 style={{ fontSize: '3rem', color: '#4B4B4B', marginBottom: '1rem' }}>Meist</h1>
-                        <p style={{ maxWidth: '600px', margin: '0 auto', opacity: 0.8 }}>Sannela on sündmuste korraldamise ettevõte, mis on asutatud 2026. aastal.</p>
-                    </div>
-                </section>
-
-                <section className="section about-blocks">
-                    <div className="container">
-                        {/* Block 1 */}
-                        <div className="about-block alternating-block">
-                            <div className="about-image-wrapper">
-                                <div className="placeholder-img">
-                                    <Leaf size={48} opacity={0.5} />
+        <section id="AboutUs">
+            <div className="AboutUs">
+                <main>
+                    {/* Block 1 */}
+                    <section className="section" style={{ backgroundColor: 'var(--bg-color)', paddingTop: '160px' }}>
+                        <div className="container">
+                            <div className="about-block alternating-block" style={{ marginBottom: 0 }}>
+                                <div className="about-image-wrapper">
+                                    <img src={Sannela} alt="Sannela" style={{ width: '100%', height: '100%', objectFit: 'cover' }} />
+                                </div>
+                                <div className="about-text-wrapper">
+                                    <h2>Meie lugu</h2>
+                                    <p>Mõned ideed sünnivad kiiresti, teised kasvavad vaikselt aastaid.</p>
+                                    <p>Meie lugu sai alguse juba ammu enne seda, kui ettevõte ametlikult sündis. Viie aasta jooksul on meid ühendanud sõprus ja mitmed ühised tegemised.</p>
+                                    <p>Selle aja jooksul oleme lahendanud ootamatuid olukordi, pidanud pikki koosolekuid ja veel pikemaid vestlusi maailma asjadest, tulevikuplaanidest ning ideedest, mida ühel päeval ellu viia. Üsna kiiresti sai selgeks, et mõtleme paljudes asjades sarnaselt ning täiendame teineteist loomulikul viisil.</p>
+                                    <p>Meie koostöö tugevuseks on usaldus, avatud suhtlus ja võime mõista teineteist sageli juba poole sõna pealt. Kui üks meist näeb suurt pilti ja loob ideid, siis teine aitab need süsteemselt ja läbimõeldult ellu viia.</p>
+                                    <p>Usume, et kõige meeldejäävamad sündmused sünnivad siis, kui loovus, hea korraldus ja siiras hoolimine käivad käsikäes. Just selliseid kogemusi soovime luua ka oma klientidele.</p>
                                 </div>
                             </div>
-                            <div className="about-text-wrapper">
-                                <h2>Meie visioon</h2>
-                                <p>Soovime luua sündmusi, mis pole lihtsalt ilusad, vaid ka tähendusrikkad. Iga detail on meie jaoks oluline ja me panustame kogu hingega, et saavutada oodatud tulemus.</p>
-                            </div>
                         </div>
+                    </section>
 
-                        {/* Block 2 */}
-                        <div className="about-block alternating-block reverse">
-                            <div className="about-image-wrapper">
-                                <div className="placeholder-img">
-                                    <Heart size={48} opacity={0.5} />
+                    {/* Block 2 */}
+                    <section className="section" style={{ backgroundColor: 'var(--light-tone)' }}>
+                        <div className="container">
+                            <div className="about-block alternating-block reverse" style={{ marginBottom: 0 }}>
+                                <div className="about-image-wrapper">
+                                    <img src={Lisann} alt="Lisann" style={{ width: '100%', height: '100%', objectFit: 'cover' }} />
+                                </div>
+                                <div className="about-text-wrapper">
+                                    <h2>Lisann Raid</h2>
+                                    <p>Mulle meeldib luua hetki, mis toovad inimesed kokku - olgu selleks kontsert, seminar, pulm, sünnipäev või mõni muu oluline sündmus. Kõige rohkem rõõmustab mind hetk, kui esialgsest mõttest saab päris sündmus, mis toob inimesed kokku ja loob väärtuslikke mälestusi.</p>
+                                    <p>Olen omandanud sotsiaalteaduste bakalaurusekraadi kultuurikorralduse erialal ning aastaid tegutsenud kultuurikorralduse valdkonnas, planeerides ja ellu viies väga erinevaid sündmusi – alates kontsertidest ja kogukonnaüritustest kuni seminaride, pidulike vastuvõttude ja eriliste tähtpäevadeni. Mulle meeldib leida lahendusi, hoida tervikpilti ning märgata ka neid väikseid detaile, mis sageli määravad kogu sündmuse õnnestumise.</p>
+                                    <p>Minu portfooliosse kuuluvad:</p>
+                                    <ul>
+                                        <li>Viljandi Folk</li>
+                                        <li>Treski Fest</li>
+                                        <li>Tallinn Music Week</li>
+                                    </ul>
+                                    <p>Pean oluliseks avatud suhtlust, usaldusväärsust ja seda, et iga klient tunneks end kogu protsessi jooksul hoituna. Minu jaoks on iga sündmus oma nägu ning väärib personaalset lähenemist.</p>
                                 </div>
                             </div>
-                            <div className="about-text-wrapper">
-                                <h2>Meie kogemus</h2>
-                                <p>Oleme aastaid tegutsenud ürituste korraldamise valdkonnas, aidates ellu viia nii väiksemaid erapidusid kui ka suurejoonelisi firmaüritusi. Meie meeskond koosneb oma ala proffidest.</p>
-                            </div>
                         </div>
+                    </section>
 
-                        {/* Block 3 */}
-                        <div className="about-block alternating-block">
-                            <div className="about-image-wrapper">
-                                <div className="placeholder-img">
-                                    <Sparkles size={48} opacity={0.5} />
+                    {/* Block 3 */}
+                    <section className="section" style={{ backgroundColor: 'var(--bg-color)' }}>
+                        <div className="container">
+                            <div className="about-block alternating-block" style={{ marginBottom: 0 }}>
+                                <div className="about-image-wrapper">
+                                    <img src={Annela} alt="Annela" style={{ width: '100%', height: '100%', objectFit: 'cover' }} />
+                                </div>
+                                <div className="about-text-wrapper">
+                                    <h2>Annela Virkus</h2>
+                                    <p>Minu jaoks on oluline teha tööd, mis pakub nii mulle kui teistele rõõmu, loob positiivseid emotsioone ning võimaldab olla osa millestki olulisest.</p>
+                                    <p>Oma teekonda sündmuskorralduses alustasin juba põhikoolis, kus õpilasesinduse koosseisu kuuludes olin erinevate koolisündmuste korraldustiimis ning loovtööna sõbrapäeva kontserdi teoks tegin. Sealt edasi on tee aeg-ajalt mind ürituste radadele tagasi viinud nii Halloweeni ja gender reveal üritusi, sünnipäevapidusid kui kollektiivide koosolekuid, töötubasid, jõulukontserte ja laagreid korraldama. Aastate jooksul olen saanud kogemusi erinevate projektide ja sündmuste ettevalmistamisel tegeledes eelarvete, taotluste, pakkumiste ning paljude nende nähtamatute, kuid väga oluliste detalilidega, mis aitavad ideedel teoks saada.</p>
+                                    <p>Olen lõpetanud ettevõtluse ja projektijuhtimise eriala, mis toetab mind ka sündmuskorraldusel. Mulle meeldib süsteemsus, selgus ja hästi toimivad protsessid. Tabelid, ajakavad, hinnapakkumised ja tehnilised lahendused on minu jaoks mitte kohustus, vaid osa tööst, mida ma tõeliselt naudin. Rahulik meel ja põhjalikkus aitavad mul leida lahendusi ka keerulisemates olukordades.</p>
+                                    <p>Emana hindan eriti aega, häid inimesi ja väärtuslikke kogemusi. Just seetõttu soovin luua sündmusi, mis pakuvad rõõmu, ühendavad inimesi ning jätavad endast sooja mälestuse.</p>
                                 </div>
                             </div>
-                            <div className="about-text-wrapper">
-                                <h2>Meie lähenemine</h2>
-                                <p>Iga klient on meie jaoks eriline. Kuulame teie soove ja pakume välja unikaalseid lahendusi, mis teevad teie sündmuse kordumatuks ja meeldejäävaks.</p>
-                            </div>
                         </div>
-                    </div>
-                </section>
-            </main>
-        </div>
+                    </section>
+                </main>
+            </div>
+        </section>
     );
 }
 

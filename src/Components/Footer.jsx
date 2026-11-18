@@ -1,8 +1,36 @@
-import React from 'react';
-import { Leaf, Heart, Sparkles, Calendar, ArrowRight } from 'lucide-react';
+import { useNavigate, useLocation } from 'react-router-dom';
 import '../index.css';
 
 function Footer() {
+    const navigate = useNavigate();
+    const location = useLocation();
+
+    const handleNav = (target) => {
+        if (target === 'about-page') {
+            navigate('/meist');
+        } else if (target === 'home') {
+            if (location.pathname !== '/') {
+                navigate('/');
+            }
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        } else {
+            if (location.pathname !== '/') {
+                navigate('/');
+                setTimeout(() => {
+                    const element = document.getElementById(target);
+                    if (element) {
+                        element.scrollIntoView({ behavior: 'smooth' });
+                    }
+                }, 100);
+            } else {
+                const element = document.getElementById(target);
+                if (element) {
+                    element.scrollIntoView({ behavior: 'smooth' });
+                }
+            }
+        }
+    };
+
     return (
         <footer className="footer">
             <div className="container">
@@ -14,18 +42,27 @@ function Footer() {
                     <div className="footer-col">
                         <h4>Navigatsioon</h4>
                         <ul>
-                            <li><a href="#home">Avaleht</a></li>
-                            <li><a href="#about">Meist</a></li>
-                            <li><a href="#services">Teenused</a></li>
-                            <li><a href="#contact">Kontakt</a></li>
+                            <li><a href="#avaleht" onClick={(e) => { e.preventDefault(); handleNav('home'); }}>Avaleht</a></li>
+                            <li><a href="#meist" onClick={(e) => { e.preventDefault(); handleNav('about-page'); }}>Meist</a></li>
+                            <li><a href="#teenused" onClick={(e) => { e.preventDefault(); handleNav('teenused'); }}>Teenused</a></li>
+                            <li><a href="#kontakt" onClick={(e) => { e.preventDefault(); handleNav('kontakt'); }}>Kontakt</a></li>
                         </ul>
                     </div>
                     <div className="footer-col">
                         <h4>Kontakt</h4>
                         <ul>
-                            <li>sannela@gmail.com</li>
+                            <li>Sannela OÜ</li>
+                            <li>Reg. kood: 17562920</li>
+                            <li>sannela.info@gmail.com</li>
                             <li>+372 XXXX XXXX</li>
                             <li>Viljandi, Eesti</li>
+                        </ul>
+                    </div>
+                    <div className="footer-col">
+                        <h4>Sotsiaalmeedia</h4>
+                        <ul>
+                            <li><a href="https://www.instagram.com/sannelaevents" target="_blank" rel="noopener noreferrer">Instagram</a></li>
+                            <li><a href="https://www.facebook.com/sannela" target="_blank" rel="noopener noreferrer">Facebook</a></li>
                         </ul>
                     </div>
                 </div>
@@ -35,6 +72,6 @@ function Footer() {
             </div>
         </footer>
     );
-};
+}
 
 export default Footer

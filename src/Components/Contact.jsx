@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import { useState } from 'react';
 import '../index.css';
 
 function Contact() {
@@ -16,7 +16,7 @@ function Contact() {
     };
 
     return (
-        <section id="contact" className="section contact">
+        <section id="kontakt" className="section contact">
             <div className="container">
                 <div className="contact-box">
                     <h2 className="section-title">Võta meiega ühendust</h2>
@@ -46,8 +46,12 @@ function Contact() {
                                     <input type="email" required placeholder="Sinu e-mail" />
                                 </div>
                                 <div className="form-group">
+                                    <label>Telefoninumber</label>
+                                    <input type="tel" required placeholder="Sinu telefoninumber" />
+                                </div>
+                                <div className="form-group">
                                     <label>Sõnum</label>
-                                    <textarea required placeholder="Kuidas saame teid aidata?" rows="4"></textarea>
+                                    <textarea required placeholder="Kuidas saame Sind aidata?" rows="4"></textarea>
                                 </div>
                                 <button type="submit" className="btn" style={{ width: '100%' }}>Saada</button>
                             </form>
@@ -57,6 +61,6 @@ function Contact() {
             )}
         </section>
     );
-};
+}
 
 export default Contact;

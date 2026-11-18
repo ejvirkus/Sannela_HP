@@ -1,7 +1,6 @@
-import React from 'react';
-import { Leaf, Heart, Sparkles, Calendar, ArrowRight } from 'lucide-react';
+import { ArrowRight } from 'lucide-react';
 import '../index.css';
-import AboutUs from '../Pages/AboutUs.jsx';
+import Sannela1 from '../assets/AAP05719.jpg';
 
 import { useNavigate } from 'react-router-dom';
 
@@ -9,16 +8,10 @@ function About() {
     const navigate = useNavigate();
 
     return (
-        <section id="about" className="section about">
+        <section id="meist" className="section about">
             <div className="container about-grid">
                 <div className="about-image">
-                    {/* Placeholder for an aesthetic image */}
-                    <div style={{
-                        width: '100%', height: '100%', backgroundColor: '#E2E8D7', display: 'flex',
-                        alignItems: 'center', justifyContent: 'center', color: '#4B4B4B'
-                    }}>
-                        <Leaf size={64} opacity={0.5} />
-                    </div>
+                    <img src={Sannela1} alt="Sannela1" style={{ width: '100%', height: '100%', objectFit: 'cover' }} />
                 </div>
                 <div className="about-content">
                     <h2 className="section-title">Kes me oleme</h2>
@@ -35,6 +28,6 @@ function About() {
             </div>
         </section>
     );
-};
+}
 
 export default About;
