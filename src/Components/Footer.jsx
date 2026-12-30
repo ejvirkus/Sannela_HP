@@ -53,16 +53,15 @@ function Footer() {
                         <ul>
                             <li>Sannela OÜ</li>
                             <li>Reg. kood: 17562920</li>
-                            <li>sannela.info@gmail.com</li>
-                            <li>+372 XXXX XXXX</li>
-                            <li>Viljandi, Eesti</li>
+                            <li><a href="mailto:sannela.info@gmail.com" target="_blank" rel="noopener noreferrer">sannela.info@gmail.com</a></li>
+                            <li><a href="https://maps.google.com/?q=Viljandi" target="_blank" rel="noopener noreferrer">Viljandi, Eesti</a></li>
                         </ul>
                     </div>
                     <div className="footer-col">
                         <h4>Sotsiaalmeedia</h4>
                         <ul>
                             <li><a href="https://www.instagram.com/sannelaevents" target="_blank" rel="noopener noreferrer">Instagram</a></li>
-                            <li><a href="https://www.facebook.com/sannela" target="_blank" rel="noopener noreferrer">Facebook</a></li>
+                            <li><a href="https://www.facebook.com/profile.php?id=61592574271565" target="_blank" rel="noopener noreferrer">Facebook</a></li>
                         </ul>
                     </div>
                 </div>
