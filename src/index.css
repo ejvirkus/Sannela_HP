@@ -261,6 +261,12 @@ a {
   background-color: var(--primary-color);
 }
 
+.services .section-title::after,
+.contact .section-title::after {
+  left: 50%;
+  transform: translateX(-50%);
+}
+
 .services {
   background-color: var(--light-tone);
 }
@@ -331,6 +337,12 @@ a {
   font-family: var(--font-heading);
   font-size: 2rem;
   margin-bottom: 1rem;
+}
+
+.footer-tagline {
+  opacity: 0.8;
+  max-width: 300px;
+  margin: 0;
 }
 
 .footer-content {
@@ -449,12 +461,18 @@ a {
 
   .footer-content {
     flex-direction: column;
+    align-items: center;
     gap: 2rem;
     text-align: center;
   }
 
   .footer-col {
+    width: 100%;
     text-align: center;
+  }
+
+  .footer-tagline {
+    margin: 0 auto;
   }
 }
 
@@ -569,13 +587,14 @@ a {
 }
 
 .about-image-wrapper {
-  width: 400px;
+  width: 100%;
+  max-width: 400px;
   height: 500px;
-  left: 100px;
+  left: 0;
   border-radius: 4px;
   position: relative;
   background-color: var(--light-tone);
-  margin-bottom: 1.5rem;
+  margin: 0 auto 1.5rem auto;
 }
 
 .about-image-wrapper::after {

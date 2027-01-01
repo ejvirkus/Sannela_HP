@@ -37,7 +37,7 @@ function Footer() {
                 <div className="footer-content">
                     <div className="footer-col" style={{ flex: 1 }}>
                         <div className="footer-logo">Sannela</div>
-                        <p style={{ opacity: 0.8, maxWidth: '300px' }}>Loome meeldejäävaid sündmusi, mis ühendavad inimesi.</p>
+                        <p className="footer-tagline">Loome meeldejäävaid sündmusi, mis ühendavad inimesi.</p>
                     </div>
                     <div className="footer-col">
                         <h4>Navigatsioon</h4>
