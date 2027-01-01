@@ -33,3 +33,4 @@ sannela.ee 2027-01-01T15:37:05.544563Z 85.203.50.38 6508 - - "GET / HTTP/1.1" 30
 sannela.ee 2027-01-01T16:09:38.198467Z 185.7.252.117 58433 - - "GET / HTTP/1.1" 301 548 "-" "Mozilla/5.0 (compatible; uber-monitooring-zone/1.0; +https://www.uber.ee/monitooring/)" 1139 host:sannela.ee (---)
 sannela.ee 2027-01-01T16:15:41.285676Z 185.7.252.117 62036 - - "GET / HTTP/1.1" 301 548 "-" "Mozilla/5.0 (compatible; uber-monitooring-zone/1.0; +https://www.uber.ee/monitooring/)" 701 host:sannela.ee (---)
 sannela.ee 2027-01-01T16:20:44.218358Z 212.156.70.154 53145 - - "GET / HTTP/1.1" 301 529 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36" 965 host:sannela.ee (---)
+sannela.ee 2027-01-01T19:07:44.981501Z 135.136.64.58 60046 - - "GET / HTTP/1.1" 301 585 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36" 497 host:sannela.ee (---)
